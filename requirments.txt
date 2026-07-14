@@ -1,0 +1,4 @@
+
+ipykernel
+numphy
+pandas
